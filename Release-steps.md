@@ -27,6 +27,10 @@ virtualenv --no-site-packages -p /usr/bin/$PYTHON $PYENV_HOME
 pip install --quiet bumpversion
 
 # Increment version number here.
+# ${RELEASE_TYPE} environment variable can be one of - patch, minor, major
+# The version will be updated according to this parameter.
+# If you want to update the version manually, make sure to update setup.py and 
+# setup.cfg files instead of this line.
 bumpversion ${RELEASE_TYPE} version.py
 
 # Setup the authentication required for deploy
