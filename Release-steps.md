@@ -75,9 +75,10 @@ git push origin HEAD:master
 # Publish documentations
 pip install --quiet pdoc
 pip install .
+rm -rf html 
 pdoc --html --html-dir html sioux
 
 # Copy documentations to bilbo.
-scp -r html/sioux/ khashab2@bilbo.cs.illinois.edu:/mounts/bilbo/disks/0/www/cogcomp/html/software/doc/sioux/
+scp -r html/sioux/* khashab2@bilbo.cs.illinois.edu:/mounts/bilbo/disks/0/www/cogcomp/html/software/doc/sioux/
 
 ```
