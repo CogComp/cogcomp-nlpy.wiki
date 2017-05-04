@@ -1,5 +1,5 @@
 
-```
+```bash
 # These commands are invoked twice due to the Configuration Matrix.
 # Hence, we run them only during Python 3
 
