@@ -1,5 +1,3 @@
-
-```bash
 # These commands are invoked twice due to the Configuration Matrix.
 # Hence, we run them only during Python 3
 
@@ -13,7 +11,7 @@ PYENV_HOME=$WORKSPACE/.pyenv/
 
 PYTHON=python3
 
-MY_PACKAGE_NAME=sioux
+MY_PACKAGE_NAME=ccg_nlpy
 
 # Delete previously built virtualenv
 if [ -d $PYENV_HOME ]; then
@@ -46,7 +44,7 @@ PYENV_HOME=$WORKSPACE/.pyenv/
 
 PYTHON=python3
 
-MY_PACKAGE_NAME=sioux
+MY_PACKAGE_NAME=ccg_nlpy
 
 # Delete previously built virtualenv
 if [ -d $PYENV_HOME ]; then
@@ -76,9 +74,7 @@ git push origin HEAD:master
 pip install --quiet pdoc
 pip install .
 rm -rf html 
-pdoc --html --html-dir html sioux
+pdoc --html --html-dir html ccg_nlpy
 
 # Copy documentations to bilbo.
-scp -r html/sioux/* khashab2@bilbo.cs.illinois.edu:/mounts/bilbo/disks/0/www/cogcomp/html/software/doc/sioux/
-
-```
+scp -r html/ccg_nlpy/* khashab2@bilbo.cs.illinois.edu:/mounts/bilbo/disks/0/www/cogcomp/html/software/doc/ccg_nlpy/
