@@ -1,3 +1,4 @@
+```bash
 # These commands are invoked twice due to the Configuration Matrix.
 # Hence, we run them only during Python 3
 
@@ -78,3 +79,4 @@ pdoc --html --html-dir html ccg_nlpy
 
 # Copy documentations to bilbo.
 scp -r html/ccg_nlpy/* khashab2@bilbo.cs.illinois.edu:/mounts/bilbo/disks/0/www/cogcomp/html/software/doc/ccg_nlpy/
+```
