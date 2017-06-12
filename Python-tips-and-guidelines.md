@@ -67,7 +67,7 @@ Basic pattern: Use `brew` to install python. Use the `pip` installed by brew to 
   Q: Why install python 2 when it comes bundled with the os?  
   A: It is simple to keep the version you install up to date with brew. Also, apparently Apple has made their own changes to the bundled python, so you really don't want to rely on it to behave like python on other systems. Also apparently, upgrading OS X can mess up the bundled python.
 
-1. To prevent you from accidentally installing a python package outside of a virtualenv unless you really mean to, update your ~/.bashrc with the following lines:
+2. To prevent you from accidentally installing a python package outside of a `virtualenv` unless you really mean to, update your `~/.bashrc` with the following lines:
 
   ``` bash
   # Only install python packages in virtualenv
@@ -79,21 +79,21 @@ Basic pattern: Use `brew` to install python. Use the `pip` installed by brew to 
   }
   ```
 
-1. Reload to get the updates:
+3. Reload to get the updates:
 
   ``` bash
   source ~/.bash_profile
   ```
 
-1. Create a directory for your virtual environments. Create this directory as a peer of your development workspace, e.g. your 'git' or 'projects' directory. The rest of this document will assume that your project directory is ~/git and your virtual environment directory is ~/venvs.
+4. Create a directory for your virtual environments. Create this directory as a peer of your development workspace, e.g. your 'git' or 'projects' directory. The rest of this document will assume that your project directory is ~/git and your virtual environment directory is ~/venvs.
 
   ``` bash
   mkdir ~/venvs
   ```
 
-1. Create and activate some virtual environments to understand how it works:
+5. Create and activate some virtual environments to understand how it works:
 
-  To create and activate a python 2.7 virtualenv named 'py2-scripts':
+  To create and activate a python 2.7 `virtualenv` named `py2-scripts`:
 
   ``` bash
   cd ~/venvs
@@ -101,7 +101,7 @@ Basic pattern: Use `brew` to install python. Use the `pip` installed by brew to 
   source ~/venvs/py2-scripts/bin/activate
   ```
 
-  To create and activate a python 3 virtualenv named 'py3-proj':
+  To create and activate a python 3 virtualenv named `py3-proj`:
 
   ``` bash
   cd ~/venvs
@@ -109,7 +109,7 @@ Basic pattern: Use `brew` to install python. Use the `pip` installed by brew to 
   source ~/venvs/py3-proj/bin/activate
   ```
 
-  To leave an active virtualenv:
+  To leave an active `virtualenv`:
 
   ``` bash
   deactivate
@@ -117,14 +117,14 @@ Basic pattern: Use `brew` to install python. Use the `pip` installed by brew to 
 
 ### Optional steps to make life better
 
-1. Install `virtualenvwrapper`. Be sure to run this command outside of any virtualenv:
+1. Install `virtualenvwrapper`. Be sure to run this command outside of any `virtualenv`:
 
   ``` bash
   deactivate
   gpip install virtualenvwrapper
   ```
 
-1. Add the following lines to your ~/.bashrc:
+2. Add the following lines to your `~/.bashrc`:
 
   ``` bash
   # virtualenvwrapper
@@ -133,19 +133,19 @@ Basic pattern: Use `brew` to install python. Use the `pip` installed by brew to 
   source /usr/local/bin/virtualenvwrapper.sh
   ```
 
-1. Reload ~/.bashrc:
+3. Reload `~/.bashrc`:
 
   ``` bash
   source ~/.bashrc
   ```
 
-1. List your virtualenvs:
+4. List your `virtualenvs`:
 
   ``` bash
   workon
   ```
 
-1. Activate an existing virtualenv and associate a project directory with it. Assuming that your project directory for the py2-scripts virtualenv is ~/git/some-old-scripts:
+5. Activate an existing `virtualenv` and associate a project directory with it. Assuming that your project directory for the `py2-scripts` `virtualenv` is `~/git/some-old-scripts`:
 
   ``` bash
   workon py2-scripts
@@ -155,20 +155,20 @@ Basic pattern: Use `brew` to install python. Use the `pip` installed by brew to 
 
   Now, when you `workon py2-scripts`, your shell will automatically change to your project directory.
 
-1. Associate a project directory with your other virtualenv:
+1. Associate a project directory with your other `virtualenv`:
 
   ``` bash
   deactivate
   setvirtualenvproject ~/venvs/py3-proj ~/git/new-cool-project
   ```
 
-1. Going forward, you can create a virtualenv and a project directory with the same name at the same time:
+1. Going forward, you can create a `virtualenv` and a project directory with the same name at the same time:
 
   ``` bash
   mkproject [virtualenv opts] myproject
   ```
 
-  Or create a virtualenv for an existing project:
+  Or create a `virtualenv` for an existing project:
 
   ``` bash
   mkproject -f [virtualenv opts] myproject
@@ -176,6 +176,6 @@ Basic pattern: Use `brew` to install python. Use the `pip` installed by brew to 
 
 
 ### Resources
-https://hackercodex.com/guide/python-development-environment-on-mac-osx/  
-http://virtualenvwrapper.readthedocs.io/en/latest/index.html  
+ - https://hackercodex.com/guide/python-development-environment-on-mac-osx/  
+ - http://virtualenvwrapper.readthedocs.io/en/latest/index.html  
 
