@@ -155,14 +155,14 @@ Basic pattern: Use `brew` to install python. Use the `pip` installed by brew to 
 
   Now, when you `workon py2-scripts`, your shell will automatically change to your project directory.
 
-1. Associate a project directory with your other `virtualenv`:
+6. Associate a project directory with your other `virtualenv`:
 
   ``` bash
   deactivate
   setvirtualenvproject ~/venvs/py3-proj ~/git/new-cool-project
   ```
 
-1. Going forward, you can create a `virtualenv` and a project directory with the same name at the same time:
+7. Going forward, you can create a `virtualenv` and a project directory with the same name at the same time:
 
   ``` bash
   mkproject [virtualenv opts] myproject
