@@ -78,5 +78,5 @@ rm -rf html
 pdoc --html --html-dir html ccg_nlpy
 
 # Copy documentations to bilbo.
-scp -r html/ccg_nlpy/* khashab2@bilbo.cs.illinois.edu:/mounts/bilbo/disks/0/www/cogcomp/html/software/doc/ccg_nlpy/
+scp -r html/ccg_nlpy/* khashab2@bilbo.cs.illinois.edu:/srv/data/cogcomp/html/software/doc/ccg_nlpy/
 ```
