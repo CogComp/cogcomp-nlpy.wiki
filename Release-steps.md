@@ -77,6 +77,6 @@ pip install .
 rm -rf html 
 pdoc --html --html-dir html ccg_nlpy
 
-# Copy documentations to bilbo.
-scp -r html/ccg_nlpy/* khashab2@bilbo.cs.illinois.edu:/srv/data/cogcomp/html/software/doc/ccg_nlpy/
+# Copy documentations to legolas.
+scp -r html/ccg_nlpy/* khashab2@legolas.cs.illinois.edu:/srv/data/cogcomp/html/software/doc/ccg_nlpy/
 ```
