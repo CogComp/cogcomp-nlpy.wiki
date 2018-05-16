@@ -58,6 +58,8 @@ virtualenv --no-site-packages -p /usr/bin/$PYTHON $PYENV_HOME
 
 pip install --quiet twine
 
+
+pip install wheel
 # Python command to create build artifacts
 # sdist - Source Distribution (.tar.gz)
 # bdist_wheel - Binary Distribution in Wheel format (.whl)
