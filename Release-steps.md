@@ -36,7 +36,7 @@ bumpversion ${RELEASE_TYPE} version.py
 # Start the ssh-agent in the background
 eval "$(ssh-agent -s)"
 
-ssh-add /home/mangipu2/.ssh/id_rsa
+ssh-add /home/ngupta19/.ssh/id_rsa
 
 # Python deployment
 rm -rf dist/
